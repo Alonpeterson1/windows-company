@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GTA Direct Windows & Doors - Premium window and door installation services in Toronto and the Greater Toronto Area">
+    <title>GTA Direct Windows & Doors | Toronto Window & Door Installation</title>
+    <style>
+        :root {
+            --primary: #b70d09;  /* Red */
+            --secondary: #000000; /* Dark gray */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #3a3a3a;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--secondary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--primary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--primary);
+        }
+        .hero {
+            background: linear-gradient(rgba(58,58,58,0.8), rgba(58,58,58,0.8)), url('https://images.unsplash.com/photo-1600585152220-90363fe7e115?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #9a0b07;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(183,13,9,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--secondary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--primary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">GTA <span>Direct</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Premium Windows & Doors in Toronto</h2>
+            <p>Manufacturing, distributing and installing high-performance windows and doors across the GTA</p>
+            <a href="tel:6479664898" class="btn">Get a Free Estimate</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Choosing the Right Windows Company for Quality, Value, and Long-Term Comfort</h1>
+
+<p>
+When it comes to upgrading your home’s energy efficiency, comfort, and aesthetic appeal, selecting the right 
+<a href="https://gtadirectwindowsdoors.ca/windows/">windows company</a> is one of the most important decisions you can make. Homeowners in Toronto often look for a provider that offers durable window products, expert installation, and long-term reliability, and that’s exactly why many turn to GTA Direct Windows & Doors. With a reputation for excellence and a wide range of high-performance window solutions, this company has established itself as a trusted choice for homeowners who want quality without compromise. By understanding what sets a reliable provider apart, you can make a well-informed investment in your home.
+</p>
+        <img src="https://gtadirectwindowsdoors.ca/wp-content/uploads/2025/10/bay-window-and-balcony-in-room-1200x541.webp" alt="Modern windows and doors" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+             </div>
+<h2>The Role of a Professional Windows Company in Enhancing Home Efficiency</h2>
+
+<p>
+A professional windows company doesn’t just supply products—it ensures that each window installed contributes to the home’s overall performance. Poorly made or incorrectly installed windows can lead to drafts, rising utility bills, and premature wear. In contrast, high-quality window systems help maintain consistent indoor temperatures, reduce energy waste, and minimize outside noise. GTA Direct Windows & Doors provides modern, energy-efficient windows built for Toronto’s climate, helping homeowners enjoy improved comfort year-round. Whether you choose casement windows, picture windows, or bay and bow styles, the right company ensures that each unit meets or exceeds industry standards.
+</p>
+
+<h2>Why Homeowners Should Consider Long-Term Durability and Materials</h2>
+
+<p>
+One of the most important aspects of selecting a windows provider is evaluating the durability and quality of materials used. Advanced materials such as multi-chamber vinyl, reinforced frames, and Low-E coated glass significantly extend the lifespan of windows. A reputable windows company tests its products against harsh weather conditions, UV exposure, and thermal fluctuations to ensure performance longevity. GTA Direct Windows & Doors offers window systems crafted for strength and resilience, ensuring that homeowners do not face issues like warping, fading, or seal failure. The materials chosen directly influence long-term maintenance requirements and overall value.
+</p>
+
+<h2>Customization Options for Improved Comfort and Visual Appeal</h2>
+
+<p>
+Beyond functionality, aesthetic appeal plays a major role in the window-selection process. Modern households increasingly seek customizable window solutions that match their architectural style and personal taste. A professional windows company provides options for color, frame design, glazing type, and hardware customization. GTA Direct Windows & Doors offers a wide variety of styles that complement both traditional and contemporary homes. Whether you prefer sleek minimalist windows or classic designs, customization options allow you to shape how natural light flows into your home and how the property appears from the outside.
+</p>
+
+<h2>Importance of Expert Installation for Long-Lasting Results</h2>
+
+<p>
+Quality windows can only deliver their full performance potential if they are installed correctly. This is where the expertise of a dependable windows company becomes invaluable. Skilled installers ensure proper sealing, alignment, and integration with your home’s structure. Poor installation can lead to energy loss, moisture infiltration, and long-term damage to walls or frames. GTA Direct Windows & Doors employs certified installers who understand advanced installation techniques and follow strict quality-control guidelines. Their thorough, professional approach helps guarantee that every homeowner enjoys maximum efficiency and peace of mind.
+</p>
+
+<h2>Energy Savings and Financial Benefits of High-Quality Windows</h2>
+
+<p>
+Investing in premium windows may seem like a significant upfront expense, but the long-term financial benefits often outweigh the initial cost. Energy-efficient windows reduce heating and cooling bills throughout the year, making them a cost-effective upgrade for any home. Many Toronto homeowners experience noticeable reductions in energy consumption after replacing outdated windows. Additionally, high-quality windows can increase the value of your property and enhance curb appeal. A reputable windows company helps you choose products designed to deliver savings over the long term, offering a smart financial return on your investment.
+</p>
+
+<h2>The Importance of Warranty Protection and Customer Support</h2>
+
+<p>
+A professional windows provider stands behind its products with strong warranty coverage and responsive customer support. This reassurance is especially important for homeowners investing in multiple window upgrades. Warranties may cover glass units, frames, hardware, and installation workmanship, ensuring that any issues that arise are promptly addressed. GTA Direct Windows & Doors offers extensive warranty plans that reflect their confidence in the durability and reliability of their products. A trustworthy windows company is always available to answer customer questions and provide assistance whenever needed.
+</p>
+
+<h2>How to Evaluate and Compare Window Companies Before Choosing One</h2>
+
+<p>
+Before making a final decision, homeowners should compare companies based on reputation, product offerings, customer reviews, installation practices, and overall transparency. Requesting quotes, reviewing product specifications, and asking about energy-efficiency ratings can help you identify the best provider. GTA Direct Windows & Doors stands out due to its long-standing industry presence, high customer satisfaction ratings, and commitment to delivering top-quality window solutions. Comparing multiple providers ensures that you select a company aligned with your expectations and budget.
+</p>
+
+<h2>Final Thoughts</h2>
+
+<p>
+Selecting the right windows company is essential for homeowners seeking long-lasting comfort, improved home value, and greater energy efficiency. A dependable provider like GTA Direct Windows & Doors offers premium materials, expert installation, and excellent customer service, making it easier to elevate your home with confidence. By understanding the key factors involved—from durability and customization to efficiency and professional installation—you can make an informed decision that enhances your home for many years to come. Investing in the right windows provider is ultimately an investment in your home’s long-term performance, beauty, and comfort.
+</p>
+
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-window-maximize"></i>
+                <h3>Window Installation</h3>
+                <p>Professional installation of energy-efficient windows for homes and businesses.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-door-open"></i>
+                <h3>Door Installation</h3>
+                <p>Expert installation of entry doors, patio doors, and more.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-home"></i>
+                <h3>Residential Services</h3>
+                <p>Complete window and door solutions for your home.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-building"></i>
+                <h3>Commercial Services</h3>
+                <p>High-performance windows and doors for commercial properties.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-tools"></i>
+                <h3>Custom Solutions</h3>
+                <p>Tailored window and door designs to meet your specific needs.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-clipboard-check"></i>
+                <h3>Free Estimates</h3>
+                <p>No-obligation quotes for all your window and door projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">We service Toronto, Mississauga, Brampton, Hamilton, Markham, Vaughan and more. Call us today to schedule a free estimate!</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> (647) 966-4898</p>
+                <p><strong>Email:</strong> info@gtadirect.ca</p>
+                <p><strong>Address:</strong> 1110 Finch Avenue West, Toronto, ON, Canada, M3J 3J4</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:6479664898" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5762.407230345279!2d-79.474343!3d43.768632!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2ff6f41b7677%3A0x92069ebb4f4b50ff!2sGTA%20Direct%20Windows%20%26%20Doors!5e0!3m2!1sen!2sus!4v1735371587298!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>GTA Direct Windows & Doors manufactures, distributes and installs high-performance windows and doors in the Greater Toronto Area.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Service Areas</h3>
+                    <p>Toronto</p>
+                    <p>Mississauga</p>
+                    <p>Brampton</p>
+                    <p>Hamilton</p>
+                    <p>Markham</p>
+                    <p>Vaughan</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>(647) 966-4898</p>
+                    <p>info@gtadirect.ca</p>
+                    <p>1110 Finch Ave West</p>
+                    <p>Toronto, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 GTA Direct Windows & Doors. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
